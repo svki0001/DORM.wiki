@@ -1,5 +1,3 @@
-# Custom Jobs
-
 To implement more "jobs" you just have to create a new file in "DORM/API/Jobs/" which contains the following:
 
 ```php
